@@ -27,6 +27,6 @@ One thing I noticed, is that once you know where to find the correct formatting 
 With regards to the blog, Story Telling with Data, I found one of the titles, “need to know” vs “good to know”, by Mike Cisneros, was on point. The writer explains the fine line of understanding how much enough data to how much is too much, or maybe more like it really needed. 
 Finding the right balance between having an overwhelming amount of information and not enough is a difficult line to hold. I found doing the Tableau dashboard with the limited tasks that we were required to complete, was when I realized that that I wanted to do more. For example, sorting, which wasn’t part of the homework, I went ahead and sorted one of them so that I could visually understand who had the most unemployment and covid by state. Then I add the actual counts to each row on the visualization. Not required but helps to understand the data. 
 
-
+https://github.com/pme636/BIDD330/wiki/Tableau-Write-up_-P.-Everett-Week-2-BIDD-330
 
 
